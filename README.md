@@ -13,6 +13,6 @@ Ten reverbs. Ten worlds. VST3 · AU for macOS and Windows.
 **Windows:** unzip and copy the `HORIZON REVERB.vst3` folder into `C:\Program Files\Common Files\VST3`.
 
 ### Manual (PDF)
-[English](manual/HORIZON-REVERB-Manual-EN.pdf?raw=1) · [한국어](manual/HORIZON-REVERB-Manual-KO.pdf?raw=1) · [中文](manual/HORIZON-REVERB-Manual-ZH.pdf?raw=1) · [日本語](manual/HORIZON-REVERB-Manual-JA.pdf?raw=1) · [Español](manual/HORIZON-REVERB-Manual-ES.pdf?raw=1) · [Deutsch](manual/HORIZON-REVERB-Manual-DE.pdf?raw=1)
+[English](manual/HORIZON-REVERB-Manual-EN.pdf?raw=1) · [中文](manual/HORIZON-REVERB-Manual-ZH.pdf?raw=1) · [日本語](manual/HORIZON-REVERB-Manual-JA.pdf?raw=1) · [Español](manual/HORIZON-REVERB-Manual-ES.pdf?raw=1) · [Deutsch](manual/HORIZON-REVERB-Manual-DE.pdf?raw=1)
 
 See [LICENSE.txt](LICENSE.txt).
