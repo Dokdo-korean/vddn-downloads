@@ -15,8 +15,9 @@ Ten reverbs. Ten worlds. VST3 · AU for macOS and Windows.
 ### Manual (PDF)
 [English](manual/HORIZON-REVERB-Manual-EN.pdf?raw=1) · [中文](manual/HORIZON-REVERB-Manual-ZH.pdf?raw=1) · [日本語](manual/HORIZON-REVERB-Manual-JA.pdf?raw=1) · [Español](manual/HORIZON-REVERB-Manual-ES.pdf?raw=1) · [Deutsch](manual/HORIZON-REVERB-Manual-DE.pdf?raw=1)
 
-## SUPERNOVA 1.0.0 — free
-One knob for build-ups. VST3 · AU for macOS and Windows. Free for good, no licence.
+## SUPERNOVA 1.0.0 — free all January 2027
+One knob for build-ups. VST3 · AU for macOS and Windows.
+Free for everyone through January 31, 2027. Enter the code `VDDN RCRDS 2027` in the plugin (LICENCE) before then and it stays activated for good.
 
 | | |
 |---|---|
