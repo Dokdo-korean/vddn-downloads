@@ -15,4 +15,15 @@ Ten reverbs. Ten worlds. VST3 · AU for macOS and Windows.
 ### Manual (PDF)
 [English](manual/HORIZON-REVERB-Manual-EN.pdf?raw=1) · [中文](manual/HORIZON-REVERB-Manual-ZH.pdf?raw=1) · [日本語](manual/HORIZON-REVERB-Manual-JA.pdf?raw=1) · [Español](manual/HORIZON-REVERB-Manual-ES.pdf?raw=1) · [Deutsch](manual/HORIZON-REVERB-Manual-DE.pdf?raw=1)
 
+## SUPERNOVA 1.0.0 — free
+One knob for build-ups. VST3 · AU for macOS and Windows. Free for good, no licence.
+
+| | |
+|---|---|
+| macOS (VST3 · AU) | [SUPERNOVA-1.0.0-mac.pkg](SUPERNOVA-1.0.0-mac.pkg?raw=1) |
+| Windows (VST3) | [SUPERNOVA-1.0.0-win.zip](SUPERNOVA-1.0.0-win.zip?raw=1) |
+
+**Mac:** if macOS blocks the installer: System Settings → Privacy & Security → Open Anyway.
+**Windows:** unzip and copy the `SUPERNOVA.vst3` folder into `C:\Program Files\Common Files\VST3`.
+
 See [LICENSE.txt](LICENSE.txt).
