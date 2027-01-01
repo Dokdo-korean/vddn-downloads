@@ -3,6 +3,8 @@
 ## HORIZON REVERB 0.1.1
 Ten reverbs. Ten worlds. VST3 · AU for macOS and Windows.
 
+**New Year 2027:** open LICENCE in the plugin and enter `VDDN RCRDS 2027` by January 7, 2027. It stays activated for good. (Builds downloaded before January 1 don't know this code. Download again.)
+
 
 | | |
 |---|---|
